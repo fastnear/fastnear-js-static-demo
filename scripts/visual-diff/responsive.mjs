@@ -1,6 +1,6 @@
 // responsive.mjs — screenshot the hero banner at real-device viewport widths.
 //
-// Use this to check that the big "FastNear ▮ → [JS]" treatment stays readable
+// Use this to check that the big "FastNEAR ▮ → [JS]" treatment stays readable
 // and proportional across mobile/tablet/desktop widths, and that nothing below
 // the hero breaks on narrow viewports.
 //

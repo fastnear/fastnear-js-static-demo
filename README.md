@@ -1,4 +1,4 @@
-# Berry Club: Task-First FastNear JS Examples
+# Berry Club: Task-First FastNEAR JS Examples
 
 This repo hosts a working [Berry Club](https://berryclub.io) demo on NEAR, built with [`@fastnear/api`](https://www.npmjs.com/package/@fastnear/api) and [`@fastnear/wallet`](https://www.npmjs.com/package/@fastnear/wallet).
 
@@ -116,7 +116,7 @@ Discovery order for agents:
 
 1. Read llms.txt — Start with the concise repo and runtime map.
 2. Fetch recipes.json — Use the hosted machine-readable recipe catalog with stable IDs, families, auth, returns, and snippets.
-3. Run agents.js — Use the hosted terminal wrapper when you want the FastNear JS surface.
+3. Run agents.js — Use the hosted terminal wrapper when you want the FastNEAR JS surface.
 4. Read llms-full.txt — Go here for the complete reference when the concise map is not enough.
 5. Fall back to curl + jq — Use raw transport when survey scripting or HTTP-level inspection is more useful.
 
@@ -183,7 +183,7 @@ printf 'block_hash=%s\nstorage_usage=%s\n' "$BLOCK_HASH" "$STORAGE_USAGE"
 ### Choose the surface quickly
 
 - `rpc`: Canonical NEAR JSON-RPC defaults for direct contract views, account state, and transaction status checks.
-- `api`: FastNear REST aggregations for account holdings, staking, and public-key oriented lookups.
+- `api`: FastNEAR REST aggregations for account holdings, staking, and public-key oriented lookups.
 - `tx`: Indexed transaction and receipt lookups for readable execution history by hash, account, or block.
 - `transfers`: Asset-movement-focused history for accounts when the question is specifically about transfers, not full execution.
 - `neardata`: Block and shard documents for recent chain-state inspection without reconstructing shard layouts yourself.
@@ -238,7 +238,7 @@ The difference is that this README now starts where the docs do: with the task, 
 
 ## Generated Agent Artifacts
 
-This hosted repo now mirrors the agent-first source of truth from the sibling FastNear JS monorepo instead of hand-maintaining snippet copies.
+This hosted repo now mirrors the agent-first source of truth from the sibling FastNEAR JS monorepo instead of hand-maintaining snippet copies.
 
 - `public/generated/recipes/index.json` is synced from `/Users/mikepurvis/near/fastnear-js-monorepo/recipes/index.json`
 - `public/recipes.json` is the hosted alias for that same machine-readable recipe catalog

@@ -266,7 +266,7 @@ const demoConfigs = {
   mainnet: {
     sectionTitle: "Berry Club and berry.fast show the same library working in real apps.",
     sectionSummaryHtml:
-      "The same FastNear JS runtime driving a live app — a berry.fast board crop and wallet-backed Berry Club actions.",
+      "The same FastNEAR JS runtime driving a live app — a berry.fast board crop and wallet-backed Berry Club actions.",
     previewTitle: "berry.fast board preview",
     cardKicker: "Wallet-backed example",
     cardTitle: "Draw or buy tokens",
@@ -334,7 +334,7 @@ const demoConfigs = {
       `Draw (writes to <code>berryfast.near</code>), Buy (writes to <code>berryclub.ek.near</code>), and Sign DelegateAction (signs <code>berryclub.ek.near</code>) only fire when the target contract above is the default <code>berryclub.ek.near</code>. Switch back to re-enable, or use the console snippets below to call <code>app.contractId</code> directly.`,
   },
   testnet: {
-    sectionTitle: "A testnet counter on the same FastNear runtime.",
+    sectionTitle: "A testnet counter on the same FastNEAR runtime.",
     sectionSummaryHtml:
       "The same library driving berry.fast — pointed at <code>count.mike.testnet</code> for a one-method demo.",
     previewTitle: "Counter preview",
@@ -423,7 +423,7 @@ const serviceDocs = {
     title: "API",
     url: `${DOCS_BASE}/api`,
     cta: "Read docs",
-    summary: "FastNear aggregated account and public-key APIs.",
+    summary: "FastNEAR aggregated account and public-key APIs.",
   },
   tx: {
     title: "Transactions",
@@ -467,7 +467,7 @@ const docsLaunchLinks = [
   {
     title: "API",
     family: "api",
-    description: "FastNear REST APIs for account ownership, holdings, and public-key discovery.",
+    description: "FastNEAR REST APIs for account ownership, holdings, and public-key discovery.",
     url: `${DOCS_BASE}/api`,
   },
   {
@@ -497,13 +497,13 @@ const docsLaunchLinks = [
   {
     title: "Agents",
     family: "agents",
-    description: "Agent guidance, authentication posture, and API-family routing across FastNear docs.",
+    description: "Agent guidance, authentication posture, and API-family routing across FastNEAR docs.",
     url: `${DOCS_BASE}/agents`,
   },
   {
     title: "Auth & Access",
     family: "auth",
-    description: "API key patterns, bearer/query auth, and shared FastNear access guidance.",
+    description: "API key patterns, bearer/query auth, and shared FastNEAR access guidance.",
     url: `${DOCS_BASE}/auth`,
   },
 ];
@@ -934,7 +934,7 @@ function buildQuickstartSupportCard(support) {
       <div class="support-note">
         ${buildCallout({
           variant: "info",
-          title: "Set your FastNear API key",
+          title: "Set your FastNEAR API key",
           bodyHtml: `${escapeHtml(support.apiKeySummary || `Set ${support.apiKeyEnvVar} before running the authenticated snippets.`).replace(
             support.apiKeyEnvVar,
             `<code>${escapeHtml(support.apiKeyEnvVar)}</code>`
@@ -1170,7 +1170,7 @@ function buildCatalogNote(generated) {
       and stay aligned with
       <a class="${escapeHtml(textLinkClass(generated.support.hostedAgentEntry))}" href="${escapeHtml(generated.support.hostedAgentEntry)}" rel="noopener noreferrer" target="_blank">agents.js</a>,
       <a class="${escapeHtml(textLinkClass(generated.support.hostedLlmsUrl || `${CANONICAL_HOSTED_ASSET_ORIGIN}/llms.txt`))}" href="${escapeHtml(generated.support.hostedLlmsUrl || `${CANONICAL_HOSTED_ASSET_ORIGIN}/llms.txt`)}" rel="noopener noreferrer" target="_blank">llms.txt</a>,
-      and the broader FastNear docs. Start with the lower-level families above when you want exact control; use these helpers when you want the shortest task path. The full snippet variants stay in the catalog even though this landing page shows one primary path per task.
+      and the broader FastNEAR docs. Start with the lower-level families above when you want exact control; use these helpers when you want the shortest task path. The full snippet variants stay in the catalog even though this landing page shows one primary path per task.
     </p>
   `;
 }
@@ -1213,7 +1213,7 @@ function renderNormalizedCatalog(generated) {
       ? buildQuickstartCard({
           codeId: "hero-terminal-snippet",
           kicker: "agents.js",
-          title: "Run FastNear JS in one terminal command",
+          title: "Run FastNEAR JS in one terminal command",
           summary: "Use the hosted agent wrapper, work with normal JavaScript objects, and keep the next step in JS.",
           snippet: terminalSnippet,
         })
