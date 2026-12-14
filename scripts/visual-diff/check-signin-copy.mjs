@@ -58,7 +58,7 @@ async function probe(browser, networkParam) {
   if (!/draw or buy/i.test(m.copy.signinTitle || "")) failures.push(`mainnet title wrong: ${m.copy.signinTitle}`);
   if (!/draw|buy_tokens|berryclub/i.test(m.copy.signinNote || "")) failures.push(`mainnet note wrong: ${m.copy.signinNote}`);
   if (!/berry|berry\.fast|Berry Club/i.test(m.copy.sectionTitle || "")) failures.push(`mainnet section title wrong: ${m.copy.sectionTitle}`);
-  if (!/berry|berryclub|FastNear/i.test(m.copy.sectionSummary || "")) failures.push(`mainnet section summary wrong: ${m.copy.sectionSummary}`);
+  if (!/berry|berryclub|FastNEAR/i.test(m.copy.sectionSummary || "")) failures.push(`mainnet section summary wrong: ${m.copy.sectionSummary}`);
   const mnwOnMainnet = m.wallets.some((w) => /MyNearWallet|mynearwallet/i.test(w));
   if (!mnwOnMainnet) failures.push(`mainnet picker missing MyNearWallet (found: ${m.wallets.slice(0, 10).join(", ")})`);
 

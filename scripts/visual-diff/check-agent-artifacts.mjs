@@ -176,7 +176,7 @@ function validateX402Discovery(value) {
 }
 
 const LLMS_REQUIRED_SECTIONS = [
-  "# FastNear JS monorepo",
+  "# FastNEAR JS monorepo",
   "Primary packages:",
   "Low-level-first runtime surfaces:",
   "Wallet runtime surfaces (@fastnear/wallet):",
