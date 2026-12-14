@@ -156,6 +156,12 @@ The canonical RPC endpoints are:
 
 These are configured in the near-connect executors' shared RPC client (`near-wallets/src/utils/rpc.ts`). Using multiple out-of-sync RPC providers causes "Transaction parent block hash doesn't belong to the current chain" errors — always use a single consistent endpoint.
 
+## Brand wording (December 2026)
+
+After the acquisition the brand is spelled **FastNEAR**, matching fastnear.com and docs.fastnear.com. Write it that way in page titles, meta descriptions, headings, nav labels, prose and `index.js` copy. Identifiers keep their own casing: exported names such as `createFastNearWalletSigner` and the `FastNear*Response` types are `@fastnear/*` public API, and lowercase `fastnear` domains, URLs and storage keys stay lowercase. When renaming, use a case-sensitive, whole-word replace only. The synced agent artifacts (`public/llms*.txt`, `public/recipes.json`, `public/generated/**`, `public/agents.js`) are fixed in the monorepo and re-synced, never edited here.
+
+FastNEAR is a SVRN company (NASDAQ: SVRN). Every page's `footer-shell` ends with `© {year} FastNEAR, a SVRN company. All rights reserved.`, with "a SVRN company" linking to `https://svrn.net`, which is the same wording as docs.fastnear.com. The year in the markup is only a no-JS fallback: the inline script after it fills the current year. Never hardcode a year as the only value. A new page copies the whole footer, script included.
+
 ## Dependencies
 
 All `@fastnear/*` packages version in lockstep (currently `2.5.0`; the 2.0.0
